@@ -25,7 +25,6 @@ cc_library_shared {
     ],
     srcs: [
         "ViperEffect.cpp",
-        ":effectCommonFile",
     ],
     header_libs: [
         "libhardware_headers",
